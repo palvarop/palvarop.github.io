@@ -16,9 +16,9 @@ header a{display:inline-flex;align-items:center;min-height:44px;text-decoration:
 header a:hover{text-decoration:underline;text-decoration-thickness:2px}
 .me{font:800 1.35rem Gabarito,sans-serif}
 nav{display:flex;gap:clamp(16px,2.6vw,36px)}
-.hero{height:100svh;min-height:640px;max-height:1000px;padding:84px var(--gut) 0;display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);column-gap:clamp(16px,3vw,56px);border-bottom:5px solid var(--ink)}
+.hero{height:100svh;min-height:640px;padding:84px var(--gut) 0;display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);column-gap:clamp(16px,3vw,56px);border-bottom:5px solid var(--ink)}
 .say{align-self:center;padding-bottom:26px}
-h1{font-weight:800;font-size:clamp(3rem,min(7.1vw,13svh),7rem);line-height:1.02;letter-spacing:-.025em}
+h1{font-weight:800;font-size:clamp(3rem,min(7.1vw,13svh),9.5rem);line-height:1.02;letter-spacing:-.025em}
 .say p{margin-top:22px;max-width:31em;font-size:1.2rem}
 .tray,.tools{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
 .tools{margin-top:14px}
@@ -32,7 +32,7 @@ h1{font-weight:800;font-size:clamp(3rem,min(7.1vw,13svh),7rem);line-height:1.02;
 .tools button{background:none;border-color:transparent;padding:0 4px;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.25em}
 .tools button:hover{background:none;text-decoration-thickness:4px}
 .tools{gap:22px}
-.den{position:relative;align-self:end;justify-self:center;width:min(100%,calc((100svh - 150px)*.82),620px);aspect-ratio:400/420}
+.den{position:relative;align-self:end;justify-self:center;width:min(100%,calc((100svh - 150px)*.82),860px);aspect-ratio:400/420}
 #poke{position:absolute;inset:0;background:none;border:0;padding:0;cursor:pointer;touch-action:manipulation}
 #paco{display:block;width:100%;height:100%;overflow:visible;clip-path:inset(-40% -40% 0 -40%)}
 #p-head{transform-box:view-box;transform-origin:200px 290px}
@@ -94,7 +94,7 @@ dialog h2{font-size:clamp(1.8rem,4vw,2.8rem)}
 .acts a{background:var(--ink);color:var(--paper)}
 .acts a:hover{color:var(--ink)}
 @media (max-width:900px){
-.hero{height:auto;max-height:none;display:flex;flex-direction:column;padding-top:116px}
+.hero{height:auto;display:flex;flex-direction:column;padding-top:116px}
 .say{align-self:stretch;padding-bottom:0}
 h1{font-size:clamp(2.7rem,13.4vw,6rem)}
 .say p{font-size:1.1rem;margin-top:16px}
